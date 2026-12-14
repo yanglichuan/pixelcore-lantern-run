@@ -1,0 +1,372 @@
+{
+  "size": [480, 270],
+  "scene": [2.5, 1],
+  "start": [0.06, 0.78],
+  "planes": ["mid", "far"],
+  "backdrop": true,
+  "shapes": [
+    {
+      "id": "sky_zenith",
+      "plane": "sky",
+      "box": [0.0, 0.0, 1.0, 0.56],
+      "tone": "#16203b",
+      "form": "flat",
+      "pattern": "none",
+      "role": "mass",
+      "unlit": true
+    },
+    {
+      "id": "sky_mid_band",
+      "plane": "sky",
+      "box": [0.0, 0.42, 1.0, 0.28],
+      "tone": "#2d385c",
+      "form": "flat",
+      "pattern": "none",
+      "role": "mass",
+      "unlit": true
+    },
+    {
+      "id": "sky_horizon",
+      "plane": "sky",
+      "box": [0.0, 0.62, 1.0, 0.38],
+      "tone": "#8f5a4a",
+      "form": "flat",
+      "pattern": "none",
+      "role": "mass",
+      "unlit": true
+    },
+    {
+      "id": "moon",
+      "plane": "sky",
+      "box": [0.31, 0.09, 0.056, 0.10],
+      "kind": "ellipse",
+      "tone": "#fff0c9",
+      "form": "flat",
+      "pattern": "none",
+      "role": "light",
+      "emis": 115,
+      "unlit": true
+    },
+    {
+      "id": "far_ridge_west",
+      "plane": "far",
+      "outline": [[0.0, 0.96], [0.0, 0.52], [0.11, 0.40], [0.22, 0.50], [0.38, 0.35], [0.54, 0.49], [0.58, 0.96]],
+      "tone": "#364161",
+      "form": "relief",
+      "pattern": "grain",
+      "role": "mass",
+      "edge": { "kind": "wobble", "amp": 0.012, "cell": 0.04 }
+    },
+    {
+      "id": "far_ridge_east",
+      "plane": "far",
+      "outline": [[0.48, 0.96], [0.48, 0.48], [0.64, 0.34], [0.78, 0.48], [0.91, 0.37], [1.0, 0.46], [1.0, 0.96]],
+      "tone": "#303b59",
+      "form": "relief",
+      "pattern": "grain",
+      "role": "mass",
+      "edge": { "kind": "wobble", "amp": 0.012, "cell": 0.04 }
+    },
+    {
+      "id": "mid_town_west",
+      "plane": "mid",
+      "outline": [[0.03, 0.92], [0.03, 0.52], [0.08, 0.41], [0.13, 0.52], [0.17, 0.45], [0.21, 0.54], [0.21, 0.92]],
+      "tone": "#262d42",
+      "form": "relief",
+      "pattern": { "kind": "courses", "cell": 0.035 },
+      "role": "mass"
+    },
+    {
+      "id": "mid_clocktower",
+      "plane": "mid",
+      "box": [0.25, 0.28, 0.072, 0.64],
+      "tone": "#2a3247",
+      "form": { "kind": "round", "of": "cylinder" },
+      "pattern": { "kind": "courses", "cell": 0.032 },
+      "role": "mass"
+    },
+    {
+      "id": "mid_clocktower_spire",
+      "plane": "mid",
+      "outline": [[0.244, 0.285], [0.286, 0.12], [0.328, 0.285]],
+      "tone": "#1f2638",
+      "form": "relief",
+      "pattern": "none",
+      "role": "mass"
+    },
+    {
+      "id": "mid_clock_face",
+      "plane": "mid",
+      "box": [0.274, 0.34, 0.024, 0.105],
+      "kind": "ellipse",
+      "tone": "#ffc878",
+      "form": "flat",
+      "pattern": "none",
+      "role": "light",
+      "emis": 115
+    },
+    {
+      "id": "mid_town_center",
+      "plane": "mid",
+      "outline": [[0.44, 0.92], [0.44, 0.55], [0.50, 0.45], [0.56, 0.55], [0.60, 0.48], [0.64, 0.56], [0.64, 0.92]],
+      "tone": "#252c40",
+      "form": "relief",
+      "pattern": { "kind": "courses", "cell": 0.035 },
+      "role": "mass"
+    },
+    {
+      "id": "mid_win_1",
+      "plane": "mid",
+      "box": [0.09, 0.58, 0.012, 0.055],
+      "tone": "#ffbe6b",
+      "form": "flat",
+      "pattern": "none",
+      "role": "opening",
+      "emis": 110
+    },
+    {
+      "id": "mid_win_2",
+      "plane": "mid",
+      "box": [0.51, 0.60, 0.013, 0.055],
+      "tone": "#ffbe6b",
+      "form": "flat",
+      "pattern": "none",
+      "role": "opening",
+      "emis": 110
+    },
+    {
+      "id": "mid_ruins_east",
+      "plane": "mid",
+      "outline": [[0.73, 0.92], [0.73, 0.48], [0.79, 0.38], [0.85, 0.48], [0.88, 0.48], [0.88, 0.92]],
+      "tone": "#283045",
+      "form": "relief",
+      "pattern": { "kind": "courses", "cell": 0.036 },
+      "role": "mass"
+    },
+    {
+      "id": "start_house",
+      "plane": "play",
+      "box": [0.015, 0.54, 0.088, 0.32],
+      "tone": "#4a4350",
+      "form": "relief",
+      "pattern": { "kind": "courses", "cell": 0.04 },
+      "role": "mass",
+      "cast": "none"
+    },
+    {
+      "id": "start_house_roof",
+      "plane": "play",
+      "outline": [[0.008, 0.545], [0.059, 0.41], [0.110, 0.545]],
+      "tone": "#302b3a",
+      "form": "relief",
+      "pattern": "none",
+      "role": "mass",
+      "cast": "none"
+    },
+    {
+      "id": "start_house_win",
+      "plane": "play",
+      "box": [0.049, 0.62, 0.017, 0.075],
+      "tone": "#ffc878",
+      "form": "flat",
+      "pattern": "none",
+      "role": "opening",
+      "emis": 110,
+      "cast": "none"
+    },
+    {
+      "id": "stone_pillar_1",
+      "plane": "play",
+      "box": [0.34, 0.48, 0.026, 0.39],
+      "tone": "#505666",
+      "form": { "kind": "round", "of": "cylinder" },
+      "pattern": { "kind": "courses", "cell": 0.038 },
+      "role": "mass",
+      "cast": "none"
+    },
+    {
+      "id": "stone_pillar_2",
+      "plane": "play",
+      "box": [0.64, 0.44, 0.028, 0.43],
+      "tone": "#4d5363",
+      "form": { "kind": "round", "of": "cylinder" },
+      "pattern": { "kind": "courses", "cell": 0.038 },
+      "role": "mass",
+      "cast": "none"
+    },
+    {
+      "id": "beacon_tower",
+      "plane": "play",
+      "box": [0.895, 0.34, 0.062, 0.52],
+      "tone": "#575c6e",
+      "form": { "kind": "round", "of": "cylinder" },
+      "pattern": { "kind": "courses", "cell": 0.038 },
+      "role": "mass",
+      "cast": "none"
+    },
+    {
+      "id": "beacon_roof",
+      "plane": "play",
+      "outline": [[0.888, 0.345], [0.926, 0.21], [0.964, 0.345]],
+      "tone": "#2d3242",
+      "form": "relief",
+      "pattern": "none",
+      "role": "mass",
+      "cast": "none"
+    },
+    {
+      "id": "beacon_lantern_glass",
+      "plane": "play",
+      "box": [0.914, 0.38, 0.024, 0.085],
+      "tone": "#ffe09a",
+      "form": "flat",
+      "pattern": "none",
+      "role": "light",
+      "emis": 120,
+      "cast": "none"
+    },
+    {
+      "id": "ground_start",
+      "plane": "play",
+      "box": [0.0, 0.86, 0.27, 0.14],
+      "tone": "#494f5e",
+      "form": "relief",
+      "pattern": { "kind": "courses", "cell": 0.04 },
+      "role": "mass",
+      "cast": "slab"
+    },
+    {
+      "id": "ground_step_1",
+      "plane": "play",
+      "box": [0.16, 0.77, 0.08, 0.09],
+      "tone": "#525969",
+      "form": "relief",
+      "pattern": { "kind": "courses", "cell": 0.04 },
+      "role": "mass",
+      "cast": "slab"
+    },
+    {
+      "id": "bridge_ledge_1",
+      "plane": "play",
+      "box": [0.30, 0.68, 0.09, 0.06],
+      "tone": "#575d6e",
+      "form": "relief",
+      "pattern": { "kind": "courses", "cell": 0.04 },
+      "role": "mass",
+      "cast": "slab"
+    },
+    {
+      "id": "ground_mid",
+      "plane": "play",
+      "box": [0.27, 0.87, 0.23, 0.13],
+      "tone": "#494f5e",
+      "form": "relief",
+      "pattern": { "kind": "courses", "cell": 0.04 },
+      "role": "mass",
+      "cast": "slab"
+    },
+    {
+      "id": "high_ledge_mid",
+      "plane": "play",
+      "box": [0.43, 0.60, 0.08, 0.06],
+      "tone": "#5a6070",
+      "form": "relief",
+      "pattern": { "kind": "courses", "cell": 0.04 },
+      "role": "mass",
+      "cast": "slab"
+    },
+    {
+      "id": "ground_east_1",
+      "plane": "play",
+      "box": [0.54, 0.85, 0.19, 0.15],
+      "tone": "#494f5e",
+      "form": "relief",
+      "pattern": { "kind": "courses", "cell": 0.04 },
+      "role": "mass",
+      "cast": "slab"
+    },
+    {
+      "id": "bridge_ledge_2",
+      "plane": "play",
+      "box": [0.60, 0.67, 0.09, 0.06],
+      "tone": "#575d6e",
+      "form": "relief",
+      "pattern": { "kind": "courses", "cell": 0.04 },
+      "role": "mass",
+      "cast": "slab"
+    },
+    {
+      "id": "ground_goal",
+      "plane": "play",
+      "box": [0.76, 0.86, 0.24, 0.14],
+      "tone": "#494f5e",
+      "form": "relief",
+      "pattern": { "kind": "courses", "cell": 0.04 },
+      "role": "mass",
+      "cast": "slab"
+    },
+    {
+      "id": "goal_step",
+      "plane": "play",
+      "box": [0.83, 0.77, 0.06, 0.09],
+      "tone": "#525969",
+      "form": "relief",
+      "pattern": { "kind": "courses", "cell": 0.04 },
+      "role": "mass",
+      "cast": "slab"
+    },
+    {
+      "id": "fore_bush_left",
+      "plane": "fore",
+      "outline": [[0.0, 1.0], [0.0, 0.89], [0.045, 0.92], [0.085, 0.96], [0.115, 1.0]],
+      "tone": "#121622",
+      "form": "flat",
+      "pattern": "none",
+      "role": "mass",
+      "unlit": true,
+      "edge": { "kind": "scallop", "amp": 0.015, "cell": 0.03 }
+    },
+    {
+      "id": "fore_bush_right",
+      "plane": "fore",
+      "outline": [[0.92, 1.0], [0.95, 0.93], [1.0, 0.88], [1.0, 1.0]],
+      "tone": "#121622",
+      "form": "flat",
+      "pattern": "none",
+      "role": "mass",
+      "unlit": true,
+      "edge": { "kind": "scallop", "amp": 0.015, "cell": 0.03 }
+    }
+  ],
+  "light": {
+    "key": {
+      "azimuth": 235,
+      "elevation": 24,
+      "behind": false,
+      "color": "#ffd2a0",
+      "intensity": 0.85
+    },
+    "fill": {
+      "near": 0.34,
+      "far": 0.42
+    },
+    "haze": {
+      "color": "#344166",
+      "from": 0.16,
+      "to": 0.56
+    },
+    "lamps": [
+      { "x": 0.057, "y": 0.65, "radius": 0.38, "color": "#ffba68", "plane": "play" },
+      { "x": 0.286, "y": 0.39, "radius": 0.38, "color": "#ffc675", "plane": "mid" },
+      { "x": 0.354, "y": 0.56, "radius": 0.40, "color": "#ffbd6b", "plane": "play" },
+      { "x": 0.655, "y": 0.52, "radius": 0.40, "color": "#ffbd6b", "plane": "play" },
+      { "x": 0.926, "y": 0.42, "radius": 0.62, "color": "#ffe08a", "plane": "play" }
+    ],
+    "mirrors": []
+  },
+  "motion": [],
+  "regions": [
+    { "name": "start_ridge", "box": [0.02, 0.42, 0.16, 0.50], "shape": "start_house" },
+    { "name": "mid_clocktower", "box": [0.24, 0.14, 0.12, 0.68], "shape": "mid_clocktower" }
+  ]
+}
